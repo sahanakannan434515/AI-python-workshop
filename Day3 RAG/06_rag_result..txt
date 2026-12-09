@@ -1,0 +1,23 @@
+=== Keyword overlap | top_k=1 ===
+Retrieved: ['POL-02']
+Policy excerpts:
+[POL-02] Standard Subscription Refunds:
+Monthly and annual subscription fees are non-refundable once the billing cycle has started, except where required by local consumer law or in the case of a verified duplicate charge under POL-01.
+
+Customer ticket:
+I was charged twice. Can I get the duplicate charge refunded?
+
+LLM ANSWER:
+Yes, if you can provide evidence that it was indeed a duplicate charge as per Policy [POL-01], we may be able to process a refund for the second charge. Please ensure your request includes documentation showing this duplication. If there were any issues with the first charge, please also include details on how they occurred.
+
+=== Vector search | top_k=1 ===
+Retrieved: ['POL-01']
+Policy excerpts:
+[POL-01] Duplicate Charges:
+If a customer is billed more than once for the same invoice due to a payment gateway retry, AcmeCloud refunds 100% of the duplicate transaction. Customers must report duplicate charges within 14 calendar days of the transaction date. Approved duplicate refunds are issued strictly to the original payment method within 5 business days.
+
+Customer ticket:
+I was charged twice. Can I get the duplicate charge refunded?
+
+LLM ANSWER:
+Yes, you can request a refund for the duplicate charge. You need to report this issue within 14 calendar days from the transaction date. If approved, the refund will be issued back to your original payment method within 5 business days.

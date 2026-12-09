@@ -1,0 +1,17 @@
+=== NAIVE FIXED CHUNKING (180 chars) ===
+Chunk 1: '\n[POL-01] Duplicate Charges:\nIf a customer is billed more than once for the same invoice due to a payment gateway retry, AcmeCloud refunds 100% of the duplicate transaction. Custom'
+
+Chunk 2: 'ers must report duplicate charges within 14 calendar days of the transaction date. Approved duplicate refunds are issued strictly to the original payment method within 5 business d'
+
+Chunk 3: 'ays.\n\n[POL-02] Standard Subscription Refunds:\nMonthly and annual subscription fees are non-refundable once the billing cycle has started, except where required by local consumer la'
+
+=== SECTION-AWARE CHUNKS ===
+POL-01 -> 363 chars | [POL-01] Duplicate Charges:
+POL-02 -> 235 chars | [POL-02] Standard Subscription Refunds:
+POL-03 -> 244 chars | [POL-03] Account Lockouts & Login Codes:
+POL-04 -> 193 chars | [POL-04] Downgrades & Plan Changes:
+POL-05 -> 212 chars | [POL-05] Tax & VAT Adjustments:
+
+=== COMPLETE POL-01 ===
+[POL-01] Duplicate Charges:
+If a customer is billed more than once for the same invoice due to a payment gateway retry, AcmeCloud refunds 100% of the duplicate transaction. Customers must report duplicate charges within 14 calendar days of the transaction date. Approved duplicate refunds are issued strictly to the original payment method within 5 business days.

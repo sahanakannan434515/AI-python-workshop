@@ -1,0 +1,23 @@
+# NO-RAG BASELINE TEST RESULT
+
+## Ticket 1: Billing
+
+**Customer Ticket:**
+
+I was charged twice. Can I get the duplicate charge refunded?
+
+**BOT REPLY (NO RAG):**
+
+Hello! Thank you for reaching out to us about your billing issue. We understand that this can be frustrating, but please know that we do not typically refund duplicate charges directly from our system due to how our billing process is set up.
+
+However, if you believe there might have been an error in processing or charging, it would be best to contact our customer service team at [insert contact number/email] as soon as possible. They will investigate the situation further and provide guidance on what steps should be taken next.
+
+In the meantime, please ensure that all transactions are reviewed carefully by yourself before proceeding with any actions related to refunds or corrections. If you need assistance with anything else while waiting for our response, feel free to ask!
+
+Thank you for bringing this to our attention. We appreciate your patience and understanding during this process.
+
+**Observation:**
+
+The AI generated an answer without using company policy documents. It did not provide a verified refund policy or exact refund procedure.
+
+**Result:** No-RAG Baseline Completed.

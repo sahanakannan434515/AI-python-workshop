@@ -1,0 +1,9 @@
+Policy excerpts:
+[POL-03] Account Lockouts & Login Codes:
+Accounts lock automatically after 5 failed sign-in attempts. Lockouts expire automatically after 30 minutes, or support can trigger an immediate password reset link to the verified primary email address.
+
+Customer ticket:
+I was charged twice. Can I get the duplicate charge refunded?
+
+LLM answer:
+The policy you're referring to applies to account lockouts and login codes, which does not cover duplicate charges. If you were charged twice, it might be due to a billing issue rather than an account lockout or login code problem. Please check your billing statements for any errors or contact our support team if there's still confusion.

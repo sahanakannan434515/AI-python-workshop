@@ -1,0 +1,21 @@
+Policy excerpts:
+[POL-01] Duplicate Charges:
+If a customer is billed more than once for the same invoice due to a payment gateway retry, AcmeCloud refunds 100% of the duplicate transaction. Customers must report duplicate charges within 14 calendar days of the transaction date. Approved duplicate refunds are issued strictly to the original payment method within 5 business days.
+
+[POL-02] Standard Subscription Refunds:
+Monthly and annual subscription fees are non-refundable once the billing cycle has started, except where required by local consumer law or in the case of a verified duplicate charge under POL-01.
+
+[POL-03] Account Lockouts & Login Codes:
+Accounts lock automatically after 5 failed sign-in attempts. Lockouts expire automatically after 30 minutes, or support can trigger an immediate password reset link to the verified primary email address.
+
+[POL-04] Downgrades & Plan Changes:
+Downgrading from Pro to Starter takes effect at the end of the current billing cycle. Partial-month credits are not issued for unused days after a downgrade.
+
+[POL-05] Tax & VAT Adjustments:
+If a business VAT ID was added after an invoice was paid, AcmeCloud can issue a tax credit note within 30 days of payment, applied toward future invoices rather than a cash refund.
+
+Customer ticket:
+I was charged twice. Can I get the duplicate charge refunded?
+
+LLM answer:
+Yes, you can request a duplicate charge refund if it meets the criteria outlined in Policy POL-01. You need to report the duplicate charges within 14 calendar days of the transaction date. If approved, the refund will be issued strictly to the original payment method within 5 business days. Please ensure your account is active and contact our support team for further assistance.

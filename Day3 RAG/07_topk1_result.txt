@@ -1,0 +1,37 @@
+TOP_K = 1
+
+========================================================================
+TICKET 1: I was charged twice. Can I get the duplicate charge refunded?
+------------------------------------------------------------------------
+Keyword | Retrieved: ['POL-02'] | Expected policy present: False
+LLM answer:
+Yes, if you can provide evidence that it was indeed a duplicate charge as per Policy [POL-01], we may be able to process a refund for the second charge. Please ensure your request includes documentation showing this duplication. If there were any issues with the first charge, please also include details on how they occurred.
+
+------------------------------------------------------------------------
+Vector | Retrieved: ['POL-01'] | Expected policy present: True
+LLM answer:
+Yes, you can request a refund for the duplicate charge. You need to report this issue within 14 calendar days from the transaction date. If approved, the refund will be issued back to your original payment method within 5 business days.
+
+========================================================================
+TICKET 2: Two identical transactions hit my card yesterday. How do I get my money back?
+------------------------------------------------------------------------
+Keyword | Retrieved: No match | Expected policy present: False
+LLM answer:
+To address your concern about getting your money back from two identical transactions on your card, we need more specific information.
+
+------------------------------------------------------------------------
+Vector | Retrieved: ['POL-01'] | Expected policy present: True
+LLM answer:
+To address your concern about getting your money back, report the duplicate charge within 14 calendar days of the transaction date [POL-01].
+
+========================================================================
+TICKET 3: My account locked after entering the wrong password 5 times. How long until it unlocks?
+------------------------------------------------------------------------
+Keyword | Retrieved: ['POL-03'] | Expected policy present: True
+LLM answer:
+The account will unlock automatically after 30 minutes.
+
+------------------------------------------------------------------------
+Vector | Retrieved: ['POL-03'] | Expected policy present: True
+LLM answer:
+The account will unlock automatically after 30 minutes.

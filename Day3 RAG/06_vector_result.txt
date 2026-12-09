@@ -1,0 +1,11 @@
+T1: I was charged twice. Can I get the duplicate charge refunded?
+  Keyword: [('POL-02', ['charge', 'duplicate'])]
+  Vector:  [('POL-01', 0.675)]
+
+T2: Two identical transactions hit my card yesterday. How do I get my money back?
+  Keyword: No keyword match
+  Vector:  [('POL-01', 0.421)]
+
+T3: My account locked after entering the wrong password 5 times. How long until it unlocks?
+  Keyword: [('POL-03', ['5', 'account', 'after', 'password'])]
+  Vector:  [('POL-03', 0.631)]

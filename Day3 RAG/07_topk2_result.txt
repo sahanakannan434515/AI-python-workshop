@@ -1,0 +1,13 @@
+================ TOP_K = 2 ================
+
+TICKET 1:
+Keyword | Retrieved: ['POL-02', 'POL-01'] | Expected policy present: True
+Vector | Retrieved: ['POL-01', 'POL-02'] | Expected policy present: True
+
+TICKET 2:
+Keyword | Retrieved: No match | Expected policy present: False
+Vector | Retrieved: ['POL-01', 'POL-02'] | Expected policy present: True
+
+TICKET 3:
+Keyword | Retrieved: ['POL-03', 'POL-01'] | Expected policy present: True
+Vector | Retrieved: ['POL-03', 'POL-01'] | Expected policy present: True
