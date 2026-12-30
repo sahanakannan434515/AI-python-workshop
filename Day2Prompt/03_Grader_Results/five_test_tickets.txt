@@ -1,0 +1,21 @@
+DAY 2 - FIVE TEST TICKETS
+
+Ticket 1:
+I was charged twice for my order.
+Expected Label: Billing
+
+Ticket 2:
+My sign-in code never arrived.
+Expected Label: Account Access
+
+Ticket 3:
+I cannot access my account.
+Expected Label: Account Access
+
+Ticket 4:
+I received two bills for one purchase.
+Expected Label: Billing
+
+Ticket 5:
+Please help me with my issue.
+Expected Label: Needs Review

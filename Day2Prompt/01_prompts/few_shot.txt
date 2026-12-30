@@ -1,0 +1,15 @@
+Classify the ticket as Billing, Account Access, or Needs Review.
+
+If it has both a billing and a sign-in issue, choose Billing.
+
+Examples:
+
+"Charged twice; can't sign in." → Billing
+
+"My login link expired." → Account Access
+
+"Please help." → Needs Review
+
+Ticket: [paste ticket here]
+
+Return one label only.

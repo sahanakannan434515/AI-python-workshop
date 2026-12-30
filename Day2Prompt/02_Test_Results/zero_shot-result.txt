@@ -1,0 +1,16 @@
+DAY 2 - ZERO SHOT RESULT
+
+Input Ticket:
+I paid twice for one order and can't get past the login screen.
+
+Expected Output:
+Billing
+
+Actual Output:
+Billing
+
+Status:
+Success
+
+Prompting Technique:
+Zero-shot Prompting

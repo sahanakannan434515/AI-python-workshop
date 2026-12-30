@@ -1,0 +1,9 @@
+ZERO-SHOT TEST RESULTS
+
+Ticket 1: Billing
+Ticket 2: Account Access
+Ticket 3: Account Access
+Ticket 4: Billing
+Ticket 5: Needs Review
+
+Score: 5 / 5
